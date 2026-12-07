@@ -1,0 +1,30 @@
+/* Общие стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--color-background);
+}
+
+a {
+    color: var(--color-main-text);
+    text-decoration: none;
+}
+
+p {
+    color: var(--color-main-text);
+}
+
+/* Настроки цветовой гамы */
+:root {
+    --color-background: #141816;
+    --color-card: #1D2320;
+    --color-card-borders: #2C3530;
+    --color-prim: #52A382;
+    --color-main-text: #E2E8E4;
+    --color-secondary-text: #8A9991;
+}
+
